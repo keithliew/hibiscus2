@@ -225,3 +225,46 @@ From the CoS chat (team-building and honeymoon enquiries from people who think t
 - "event"/"events" may also block someone searching for the open house until 20 Nov. Keith approved the list as shown.
 - **Website:** every lead form (13 pages, EN/MS/ZH/JA) now starts with "Looking to book a stay or event? Please contact the Lexis Hibiscus resort directly." There's no link, because approved-facts.md has no hotel contact. Live 17 Nov with Keith's yes (commit cf1afe9), after staging.
 - **Note removed, 17 Nov** (Keith: the line confuses hotel seekers into thinking the form is for booking; "Yes, remove it live"). Removed on staging first, then live (commit 5aef082). The 52 negatives stay.
+
+## Search-term review (23 Nov 2026)
+
+Scheduled read-only check. Nothing was changed in Google Ads. **Source note:** Keith's Chrome extension was not connected, so the Ads screen could not be opened. Figures come from the weekly Ads export sheet (Google Ads script, run Mon 23 Nov 05:00, covers 16 to 22 Nov) and Google Analytics (GA4, read-only, Asia/Kuala_Lumpur time). Today's (23 Nov) spend is not included. GA4 counts visits, not clicks, so its numbers run a little under Ads.
+
+**Main finding:** the plain hotel name "lexis hibiscus port dickson" is still the biggest cost. 16 to 22 Nov: 111 of 187 clicks and RM164 of RM278 (59%). Pausing the exact keyword in B on 16 Nov did not stop it; Google now matches the same search through other keywords:
+- Ad group A: 63 clicks, RM95.07, through the phrase keywords "hibiscus 2 port dickson" and "lexis hibiscus 2.0" (Google treats the hotel name as a close variant).
+- Ad group B: 48 clicks, RM68.99. About 9 were on 16 Nov before the pause; the rest came through "lexis hibiscus price".
+- The three A exact negatives from 16 Nov ([lexis hibiscus], [hibiscus port dickson], [port dickson hibiscus]) work: no A visits on those terms after 16 Nov. The full name [lexis hibiscus port dickson] was not on that list.
+
+**By ad group, 16 to 22 Nov (search-terms report):**
+
+| Ad group | Impressions | Clicks | Cost | Conversions (WhatsApp taps) |
+|---|---|---|---|---|
+| A. Lexis Hibiscus 2 | 747 | 107 | RM161.51 | 14 |
+| B. Existing resort, buyers only | 1,022 | 80 | RM116.14 | 3 |
+| C. Rental programme | 6 | 0 | 0 | 0 |
+| D. Chinese | 27 | 0 | 0 | 0 |
+
+(The keyword report shows a little more: C had 3 clicks, RM5.39, on "port dickson villa for sale" with the search terms hidden by Google; campaign total for the 7 days RM309.48, 210 clicks, 19 conversions.)
+
+Top terms with clicks: A "lexis hibiscus port dickson" 63 clicks RM95.07 (10 conv); B "lexis hibiscus port dickson" 48, RM68.99 (1); B "hibiscus port dickson" 15, RM21.94 (2); B "lexis hibiscus" 4, RM6.83; A "lexis hibiscus port dickson 2" 4, RM6.72; A "lexis hibiscus 2 port dickson" 5, RM6.21; B "port dickson hibiscus" 4, RM5.89; A "lexis hibiscus 2" 4, RM4.95. Real project-name searches (with "2") were only about 17 clicks, RM23.
+
+**17 Nov junk lead (RP-EN-AD, 10:56am):** GA4 shows one ad visit landing on /rental-programme/ that morning, in the 10am hour, with a WhatsApp tap on that page. Search: **"lexis hibiscus port dickson"**. Keyword: "hibiscus 2 port dickson" (phrase, ad group A), rental-programme ad. So the honeymoon enquiry came from a plain hotel-name search matched to a project-name keyword.
+
+**19 Nov good lead (VIL-EN-AD, 3:49pm, viewing booked):** probably the /villas/ WhatsApp tap in the 2pm hour, search "hibiscus port dickson", keyword "lexis hibiscus price" (B). Not certain: no /villas/ tap is recorded in the 3pm hour. So the one good lead may also have started from a hotel-name search.
+
+**A's two ads, 16 to 22 Nov (GA4 visits):** /villas/ 77 visits, 5 contact taps; /rental-programme/ 56 visits, 8 taps. Real leads: villas ad 1 junk (11 Nov); rental ad 1 junk (17 Nov). Too few to pick a winner.
+
+**Other hotel-guest terms that got clicks:** photos (2), premium pool villa (2), "no tel" (1), all on 16 Nov before the 17 Nov list of 52. After 17 Nov only one-offs: "lexis hibiscus port dickson beach" (21 Nov), "www lexishibiscus com" (22 Nov), "sky pool villa lexis hibiscus" (20 Nov), "lotus hibiscus port dickson" (22 Nov). The 158 negatives are doing their job; no hotel, booking, room, stay, honeymoon or team-building terms appear.
+
+**Spend:** RM562.05 of RM1,000 to 22 Nov (12 days, about RM50 a day); RM437.95 left for 23 to 30 Nov, on pace to finish near RM960.
+
+**Leads (lead-quality sheet, 12 rows, last entry 19 Nov):** 3 from Search ads: 2 junk holiday-stay seekers (11 and 17 Nov), 1 viewing booked (19 Nov). Ads counted 35 conversions over the same 12 days; they are WhatsApp taps, not messages.
+
+**Recommendation:** block the plain hotel name across the whole campaign as exact negatives (set 1 below). It frees about RM23 a day. Expect daily spend to fall well under RM50 and the RM1,000 not to be fully used, because true "Lexis Hibiscus 2" searches are few. Trade-off: the 19 Nov viewing probably came from a short hotel-name search in B ("hibiscus port dickson"), so set 1 leaves B's short variants running.
+
+**Draft negatives (NOT added; waiting for Keith's yes):**
+1. Campaign level, exact match: [lexis hibiscus port dickson], [port dickson lexis hibiscus], [hibiscus lexis port dickson], [the lexis hibiscus port dickson], [lexis hibiscus pd], [pd lexis hibiscus], [hibiscus lexis pd]. (Negatives do not match word order or close variants, so each order is listed.)
+2. Ad group A only, exact match: [hibiscus lexis], [hibiscus pd], [pd hibiscus], [lexis hibiscus resort], [hibiscus resort port dickson].
+3. Campaign level, broad: beach, pantai, gym, wifi, menu, new year, rate, lokasi, location, www, http, lexishibiscus, lexishibiscuspd, 度假村, 渡假村. ("rates" is already there but not "rate"; "度假" is there but does not catch "度假村".)
+
+Not proposed: "sky pool" (Lexis Hibiscus 2 has sky pool suites), "floor plan", "apartment", "private pool" (buyers may search these), and contact/tel/map at campaign level (kept off so "lexis hibiscus 2 contact" still shows ad A).
