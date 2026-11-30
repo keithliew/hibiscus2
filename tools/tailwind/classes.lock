@@ -10,7 +10,6 @@ aspect-square
 aspect-video
 backdrop-blur
 bg-gold
-bg-gold/15
 bg-gold/20
 bg-gold/60
 bg-navy
@@ -270,7 +269,6 @@ text-3xl
 text-6xl
 text-base
 text-center
-text-coral
 text-gold
 text-ink
 text-ink/30
@@ -323,7 +321,6 @@ aspect-[4/3]
 aspect-square
 backdrop-blur
 bg-gold
-bg-gold/15
 bg-gold/20
 bg-navy
 bg-sand
@@ -334,7 +331,6 @@ block
 border
 border-b
 border-gold
-border-gold/40
 border-l-4
 border-navy
 border-sand
@@ -485,7 +481,6 @@ text-3xl
 text-6xl
 text-base
 text-center
-text-coral
 text-gold
 text-ink
 text-ink/30
