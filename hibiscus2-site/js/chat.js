@@ -221,6 +221,8 @@
         if (!ok) { b.disabled = false; err.textContent = T.sendFail; return; }
         state.lead = true; save();
         push("chat_lead", { chat_ref: cfg.ref, chat_lang: lang, chat_intent: state.intent });
+        // A chat booking is a lead: the existing lead_form_submit conversion (Primary in Google Ads) counts it, labelled chat
+        push("lead_form_submit", { lp_variant: "chat" });
         focusForm = true; render();
       });
     });
